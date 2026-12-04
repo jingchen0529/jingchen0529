@@ -53,13 +53,7 @@
 
 ## 开源探索
 
-除了自己的项目，也会通过 Fork 阅读和探索开源实现。下面这些项目来自各自的上游作者：
-
-| 项目 | 探索方向 | 上游 |
-| :--- | :--- | :--- |
-| [DEEIX-Chat](https://github.com/jingchen0529/DEEIX-Chat) | AI 工作空间、模型路由与多模态交互 | [DEEIX-AI](https://github.com/DEEIX-AI/DEEIX-Chat) |
-| [SnowAPI](https://github.com/jingchen0529/SnowAPI) | 模型网关、用量分析与健康监测 | [Ooxygen7](https://github.com/Ooxygen7/SnowAPI) |
-| [Netcatty](https://github.com/jingchen0529/Netcatty) | SSH 工作空间、SFTP 与终端体验 | [binaricat](https://github.com/binaricat/Netcatty) |
+- [SnowAPI](https://github.com/jingchen0529/SnowAPI) · 模型网关、用量分析与健康监测。Fork 自 [Ooxygen7/SnowAPI](https://github.com/Ooxygen7/SnowAPI)。
 
 ---
 
