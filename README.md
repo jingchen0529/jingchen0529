@@ -1,114 +1,68 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=0,2,2,5,30&text=Hi%20there%20%F0%9F%91%8B&fontSize=60&fontAlignY=35&section=header" width="100%" />
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
+  <img src="./assets/header-light.svg" width="100%" alt="Jingchen — Make ideas work. AI workflows, full-stack tools.">
+</picture>
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Full-Stack+Developer;Open+Source+Enthusiast;Building+cool+things+%F0%9F%9A%80" alt="Typing SVG" />
-</div>
+# 景琛 · Jingchen
 
-<br/>
+把想法做成能用的工具。关注 **AI 视频工作流、全栈应用与自动化**。
 
-<p align="center">
-  <img src="https://img.shields.io/github/followers/jingchen0529?label=Followers&logo=github&style=for-the-badge&color=38BDF8" />
-  <img src="https://img.shields.io/github/stars/jingchen0529?label=Stars&logo=github&style=for-the-badge&color=F59E0B" />
-  <img src="https://komarev.com/ghpvc/?username=jingchen0529&label=Profile%20Views&color=10B981&style=for-the-badge" />
-</p>
+从视频里的一个镜头，到桌面上的一套数据工具，我喜欢把模型、接口和界面连起来，做出完整的工作流程。这里放着我的公开项目，以及值得继续探索的开源工具。
 
----
+[精选作品](#精选作品) · [技术与实践](#技术与实践) · [开源探索](#开源探索) · [全部仓库](https://github.com/jingchen0529?tab=repositories)
 
-## 🚀 Featured Projects
+## 精选作品
 
-<table>
-  <tr>
-    <td width="50%">
-      <h3 align="center">🎭 showVisit</h3>
-      <p align="center">
-        <a href="https://github.com/jingchen0529/showVisit">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=jingchen0529&repo=showVisit&theme=react&bg_color=0D1117&hide_border=true&border_color=38BDF8" width="100%" />
-        </a>
-      </p>
-    </td>
-    <td width="50%">
-      <h3 align="center">🤖 DEEIX-Chat</h3>
-      <p align="center">
-        <a href="https://github.com/jingchen0529/DEEIX-Chat">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=jingchen0529&repo=DEEIX-Chat&theme=react&bg_color=0D1117&hide_border=true&border_color=38BDF8" width="100%" />
-        </a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3 align="center">🌐 website-laravel</h3>
-      <p align="center">
-        <a href="https://github.com/jingchen0529/website-laravel">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=jingchen0529&repo=website-laravel&theme=react&bg_color=0D1117&hide_border=true&border_color=38BDF8" width="100%" />
-        </a>
-      </p>
-    </td>
-    <td width="50%">
-      <h3 align="center">🎬 fast-video-whipser</h3>
-      <p align="center">
-        <a href="https://github.com/jingchen0529/fast-video-whipser">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=jingchen0529&repo=fast-video-whipser&theme=react&bg_color=0D1117&hide_border=true&border_color=38BDF8" width="100%" />
-        </a>
-      </p>
-    </td>
-  </tr>
-</table>
+### [Fast Video Whisper](https://github.com/jingchen0529/fast-video-whipser)
 
----
+**从参考视频到结构化分镜，再到内容创作。**
 
-## 🛠️ Tech Stack
+面向短视频与电商内容的 AI 视频工作平台，把分析、创作和素材管理放进同一条工作流。
 
-**🎨 Frontend**  
-![Vue.js](https://img.shields.io/badge/Vue.js-35495E?logo=vuedotjs&logoColor=4FC08D&style=for-the-badge)
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB&style=for-the-badge)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?logo=typescript&logoColor=white&style=for-the-badge)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?logo=tailwind-css&logoColor=white&style=for-the-badge)
-![Element Plus](https://img.shields.io/badge/Element_Plus-409EFF?logo=element&logoColor=white&style=for-the-badge)
-![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white&style=for-the-badge)
+- **理解视频**：镜头切分、语音转写、结构化分镜与内容分析。
+- **组织创作**：参考视频复刻、根据 brief 生成脚本、接入视频生成模型。
+- **沉淀素材**：动作片段提取、素材预览、资产检索与审核。
 
-**⚙️ Backend**  
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=for-the-badge)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white&style=for-the-badge)
-![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white&style=for-the-badge)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white&style=for-the-badge)
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white&style=for-the-badge)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white&style=for-the-badge)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?logo=sqlite&logoColor=white&style=for-the-badge)
+`Python` `FastAPI` `Nuxt 4` `Vue 3` `faster-whisper` `FFmpeg`
 
-**☁️ DevOps & Tools**  
-![Docker](https://img.shields.io/badge/Docker-2CA5E0?logo=docker&logoColor=white&style=for-the-badge)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white&style=for-the-badge)
-![Nginx](https://img.shields.io/badge/Nginx-009639?logo=nginx&logoColor=white&style=for-the-badge)
-![Playwright](https://img.shields.io/badge/Playwright-45ba4b?logo=Playwright&logoColor=white&style=for-the-badge)
-![Tauri](https://img.shields.io/badge/Tauri-FFC131?logo=tauri&logoColor=black&style=for-the-badge)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=github-actions&logoColor=white&style=for-the-badge)
+[查看代码与文档 →](https://github.com/jingchen0529/fast-video-whipser#readme)
+
+### [ticket-lens](https://github.com/jingchen0529/showVisit) <sub> / showVisit</sub>
+
+**把分散的演出信息，整理成可查询、可导出的本地数据。**
+
+跨平台桌面工具，围绕大麦、猫眼、秀动的演出数据，串起采集、整理、查询和导出。
+
+- **多源整理**：统一演出、艺人、场馆、场次与票价等字段。
+- **本地使用**：Tauri 桌面界面，数据保存在本地 SQLite。
+- **交付结果**：按条件筛选，导出 CSV / Excel，用于后续分析与整理。
+
+`Python` `FastAPI` `Vue 3` `Tauri 2` `Playwright` `SQLite`
+
+[查看代码与文档 →](https://github.com/jingchen0529/showVisit#readme)
+
+## 技术与实践
+
+| 方向 | 工具与关注点 |
+| :--- | :--- |
+| **AI 与媒体** | Whisper · FFmpeg · PySceneDetect；视频理解、生成工作流、动作资产 |
+| **界面与桌面** | Vue · Nuxt · TypeScript · Tauri；把复杂流程做成可操作的界面 |
+| **服务与数据** | Python · FastAPI · MySQL · SQLite；API、任务编排与数据管理 |
+| **自动化与交付** | Playwright · Docker · GitHub Actions；流程自动化与跨平台打包 |
+
+## 开源探索
+
+除了自己的项目，也会通过 Fork 阅读和探索开源实现。下面这些项目来自各自的上游作者：
+
+| 项目 | 探索方向 | 上游 |
+| :--- | :--- | :--- |
+| [DEEIX-Chat](https://github.com/jingchen0529/DEEIX-Chat) | AI 工作空间、模型路由与多模态交互 | [DEEIX-AI](https://github.com/DEEIX-AI/DEEIX-Chat) |
+| [SnowAPI](https://github.com/jingchen0529/SnowAPI) | 模型网关、用量分析与健康监测 | [Ooxygen7](https://github.com/Ooxygen7/SnowAPI) |
+| [Netcatty](https://github.com/jingchen0529/Netcatty) | SSH 工作空间、SFTP 与终端体验 | [binaricat](https://github.com/binaricat/Netcatty) |
 
 ---
 
-## 📊 GitHub Stats
+对某个项目有想法或遇到问题，欢迎到对应仓库的 **Issues** 交流。
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jingchen0529&show_icons=true&count_private=true&theme=react&bg_color=0D1117&hide_border=true&border_color=38BDF8&include_all_commits=true&rank_icon=github&cache_seconds=1800" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jingchen0529&layout=compact&theme=react&bg_color=0D1117&hide_border=true&border_color=38BDF8&langs_count=8&cache_seconds=1800" width="49%" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=jingchen0529&theme=react&background=0D1117&hide_border=true&border=38BDF8&fire=F59E0B&ring=38BDF8&currStreakNum=38BDF8&currStreakLabel=38BDF8" width="49%" />
-</div>
-
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jingchen0529&theme=react-dark&bg_color=0D1117&hide_border=true&area=true&custom_title=Contribution%20Graph&radius=16&cache_seconds=1800" width="95%" />
-</div>
-
----
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=gradient&customColorList=0,2,2,5,30&section=footer" width="100%" />
-</div>
+[浏览全部仓库 →](https://github.com/jingchen0529?tab=repositories)　[查看开源收藏 →](https://github.com/jingchen0529?tab=stars)
